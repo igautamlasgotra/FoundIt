@@ -136,4 +136,4 @@ Failure to comply with these terms constitutes a license violation.
 
 ## License
 
-MIT with Required Attribution © 2025–2026 Gautam Lasgotra — see [LICENSE](./LICENSE)
+MIT with Required Attribution © 2026 Gautam Lasgotra — see [LICENSE](./LICENSE)
