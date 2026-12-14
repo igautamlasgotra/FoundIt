@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "description": "FoundIt — Smart Campus Lost & Found for SMVDU. AI-matched, mediated handover. MERN on free tiers.",
-  "author": "Aniket Kundal",
-  "license": "MIT",
+  "author": "Gautam Lasgotra",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "engines": {
     "node": ">=18"

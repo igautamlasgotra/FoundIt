@@ -2,12 +2,16 @@
 
 **Live:** https://found-it-six.vercel.app
 
+> **Originally created in December 2025 by [Gautam Lasgotra](https://github.com/igautamlasgotra).**
+> This project has been live and in development since then.
+
 FoundIt is a lost-and-found platform for **Shri Mata Vaishno Devi University (SMVDU)**. Anyone in the SMVDU community can report a lost or found item in seconds, and an **AI matching engine** automatically surfaces likely matches between lost and found reports — with a safe, mediated, admin-overseen **claim-and-handover** flow.
 
 - **Stack:** MERN — MongoDB (Atlas), Express, React (Vite), Node.js
 - **Hosting:** Vercel (frontend + serverless API) + MongoDB Atlas — all on **free tiers**
 - **AI matching:** DB pre-filter + Google **Gemini** (`gemini-2.5-flash`) ranking
-- **Author / owner:** **Aniket Kundal**
+- **Author / owner:** **Gautam Lasgotra** · [GitHub](https://github.com/igautamlasgotra)
+- **Created:** December 2025
 
 ---
 
@@ -108,7 +112,7 @@ npm run dev
 1. **Atlas** — create a free **M0** cluster, a database user, and allow network access from anywhere (`0.0.0.0/0`, required for Vercel's dynamic IPs). Copy the connection string.
 2. **Cloudinary / Brevo / Gemini** — create free accounts and grab the keys (see the env table). For Cloudinary, create an **unsigned** upload preset.
 3. **GitHub** — push this repo to your GitHub account.
-4. **Vercel** — “Add New → Project”, import the repo. Vercel auto-detects the config in `vercel.json` (build command `npm run build`, output `client/dist`). Add **all environment variables** from the table above, then **Deploy**.
+4. **Vercel** — "Add New → Project", import the repo. Vercel auto-detects the config in `vercel.json` (build command `npm run build`, output `client/dist`). Add **all environment variables** from the table above, then **Deploy**.
 5. Set `CLIENT_URL` to your Vercel production URL and redeploy so email links and CORS use the right origin.
 
 **Free-tier notes:** Vercel Hobby has a serverless timeout (matching keeps Gemini calls small); Atlas M0 = 512 MB; Gemini Flash free tier ≈ 1,500 req/day; Brevo ≈ 300 emails/day; Cloudinary ≈ 25 GB. The app degrades gracefully if email/AI is unavailable.
@@ -117,6 +121,19 @@ npm run dev
 
 JWT + bcrypt auth, role-based middleware, Zod validation on every write, centralized error handling, rate-limiting on auth + posting, `helmet` headers on the API, a Content-Security-Policy and security headers on the SPA (`vercel.json`), CORS locked to `CLIENT_URL` in production, and an audit log of sensitive actions. Verifying answers are hashed and never returned; personal contact is shown only to the logged-in SMVDU community.
 
+## Attribution & forking
+
+This project is released under a **modified MIT license with mandatory attribution** (see [LICENSE](./LICENSE) and [NOTICE](./NOTICE)).
+
+If you fork, clone, or derive from this project, you **must**:
+
+1. **Keep the copyright notice and LICENSE/NOTICE files** intact in your repository.
+2. **Credit the original author** (Gautam Lasgotra) in your README and in any deployed application's footer or credits page.
+3. **Not misrepresent** the derivative work as the original FoundIt project.
+4. **Not use the "FoundIt" name** or branding to promote your derivative without written permission.
+
+Failure to comply with these terms constitutes a license violation.
+
 ## License
 
-MIT © Aniket Kundal
+MIT with Required Attribution © 2025–2026 Gautam Lasgotra — see [LICENSE](./LICENSE)
