@@ -1,6 +1,6 @@
 # FoundIt — Smart Campus Lost & Found for SMVDU
 
-**Live:** https://found-it-six.vercel.app
+**Live:** https://foundit-phi.vercel.app
 
 > **Originally created in December 2025 by [Gautam Lasgotra](https://github.com/igautamlasgotra).**
 > This project has been live and in development since then.
