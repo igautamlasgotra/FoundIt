@@ -2,7 +2,7 @@
 
 **Live:** https://foundit-phi.vercel.app
 
-> **Originally created in December 2025 by [Gautam Lasgotra](https://github.com/igautamlasgotra).**
+> **Originally created in June 2026 by [Gautam Lasgotra](https://github.com/igautamlasgotra).**
 > This project has been live and in development since then.
 
 FoundIt is a lost-and-found platform for **Shri Mata Vaishno Devi University (SMVDU)**. Anyone in the SMVDU community can report a lost or found item in seconds, and an **AI matching engine** automatically surfaces likely matches between lost and found reports — with a safe, mediated, admin-overseen **claim-and-handover** flow.
@@ -11,7 +11,7 @@ FoundIt is a lost-and-found platform for **Shri Mata Vaishno Devi University (SM
 - **Hosting:** Vercel (frontend + serverless API) + MongoDB Atlas — all on **free tiers**
 - **AI matching:** DB pre-filter + Google **Gemini** (`gemini-2.5-flash`) ranking
 - **Author / owner:** **Gautam Lasgotra** · [GitHub](https://github.com/igautamlasgotra)
-- **Created:** December 2025
+- **Created:** June 2026
 
 ---
 
